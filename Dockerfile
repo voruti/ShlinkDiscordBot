@@ -10,7 +10,7 @@ COPY --chown=gradle:gradle src/ /home/gradle/compile/src/
 RUN gradle build check --no-daemon
 
 
-FROM eclipse-temurin:11.0.33_10-jre-noble@sha256:3fb954457461aeafc04e7866e25909379fcf7efa84f1d4832f1039b408fc0e44
+FROM eclipse-temurin:11.0.33.1_1-jre-noble@sha256:056c7f3c6163d6af4f735b5e951085a36d41bd6e4d3022302a3e779eb7bce8c2
 COPY --from=build /home/gradle/compile/build/libs/*all.jar /app/ShlinkDiscordBot.jar
 
 ENTRYPOINT ["java", "-jar", "/app/ShlinkDiscordBot.jar"]
