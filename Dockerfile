@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
-FROM gradle:8.14-jdk11@sha256:7d0b4560516cf54753ebd2898ae0bf7de80f91ed56f0764f37d6aa597d487be4 AS build
+FROM gradle:8.14-jdk11@sha256:e21ac791670689a5dd46e8a2699e36bb4b66ed6be74861ced61d27aacad6caf8 AS build
 WORKDIR /home/gradle/compile
 
 COPY --chown=gradle:gradle build.gradle settings.gradle /home/gradle/compile/
